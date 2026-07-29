@@ -1,0 +1,15 @@
+# 使用下面模型, 需要通过 ollama run 模型名称, 不然会报错
+#model_name: qwen3:32b
+#model_name: qwen3:8b
+#model_name: qwen3:1.7b
+model_name: qwen2.5:7b
+
+# 模型名称
+#model_name: deepseek-r1:1.5b
+
+# embedding向量模型名称
+embedding_name: bge-m3:latest
+
+server_url: http://127.0.0.1:11434
+# 提示词路径
+reporter_prompt_path: prompts/report_prompt.txt
